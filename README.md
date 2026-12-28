@@ -1,5 +1,5 @@
 
-# [Aamir Abdul Ghani] – IT Portfolio
+# Aamir Abdul Ghani – IT Portfolio
  
 I'm training for an entry-level IT support / data center technician role.
 This portfolio shows hands-on projects from my coursework.
